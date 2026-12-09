@@ -1,0 +1,3 @@
+# gitleaks false positives (reviewed 2026-12-08)
+# A UUID idempotency key in the generated API docs example, not a secret.
+1001eb4b1f1f5bdbf29d3e51c8eaa9bbd13c0951:docs/modules/GeoHotSpots.md:generic-api-key:1011
