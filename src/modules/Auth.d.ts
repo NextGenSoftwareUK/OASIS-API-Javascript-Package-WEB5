@@ -11,5 +11,6 @@ export declare class AuthModule {
   getSession(): OASISSession | null;
   isAuthenticated(): boolean;
   login(credentials: LoginCredentials): Promise<OASISResponse & { session?: OASISSession }>;
+  /** Clears the local session only; STAR has no revoke route. Revoke with the WEB4 SDK's auth.logout(). */
   logout(): Promise<void>;
 }
