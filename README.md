@@ -246,14 +246,31 @@ await star.auth.logout(); // clears the local session
 ```
 
 > STAR's `AvatarController` has no logout/revoke-token endpoint of its own (it
-> only forwards a subset of WEB 4 avatar operations), so `logout()` simply
-> clears the local session client-side - it does not call the server.
+> only forwards a subset of WEB 4 avatar operations), so `logout()` only
+> clears the local session client-side. It does not call the server, so the
+> JWT and refresh token stay valid until they expire. To revoke the session on
+> the server, sign out through the WEB 4 SDK (`@oasisomniverse/web4-api`):
+> `await oasis.auth.logout()` revokes the refresh token.
 
 If you already have a JWT (e.g. issued by your own backend), set it directly:
 
 ```js
 star.setToken(jwtToken, { avatarId, username });
 ```
+
+### Session storage and base URLs
+
+- The session lives in memory only by default, in browsers and Node alike, so a
+  page reload signs the avatar out of the SDK. Pass `persistSession: true` to
+  keep it in `localStorage` (key `oasis_session`) across reloads. The refresh
+  token is never written there, only the JWT and the avatar details; a refresh
+  token stored by an older SDK version is removed from storage when the client
+  loads.
+- `baseUrl` (in the constructor and in `setBaseUrl()`) must be `https://`.
+  Plain `http://` is accepted only for loopback hosts (`localhost`,
+  `*.localhost`, `127.0.0.0/8`, `[::1]`) during local development. Any other
+  URL throws `Refusing insecure base URL ...`, so a bearer token is never sent
+  over a clear-text connection.
 
 ## STAR runtime convenience methods
 

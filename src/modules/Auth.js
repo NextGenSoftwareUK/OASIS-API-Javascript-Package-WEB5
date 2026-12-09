@@ -8,7 +8,8 @@
  *
  * STAR's AvatarController has no logout/revoke-token endpoint of its own (it
  * only forwards a subset of WEB4 avatar operations), so logout() just clears
- * the local session client-side.
+ * the local session client-side. Revoke the session on the server with the
+ * WEB4 SDK's auth.logout(), which revokes the refresh token.
  */
 class AuthModule {
   constructor(http, tokenStore, avatarModule) {
@@ -53,7 +54,10 @@ class AuthModule {
     return { ...res, session };
   }
 
-  /** Clears the local session. STAR's AvatarController has no server-side revoke endpoint to call. */
+  /**
+   * Clears the local session only. STAR's AvatarController has no server-side revoke endpoint to call;
+   * revoke the session with the WEB4 SDK's auth.logout().
+   */
   async logout() {
     this._tokenStore.clear();
   }
