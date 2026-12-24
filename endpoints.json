@@ -2207,6 +2207,18 @@
         "requestType": null,
         "responseType": null,
         "summary": "PUT /api/competition/tournaments"
+      },
+      "MyEggEvents": {
+        "verb": "POST",
+        "route": "my-egg-events",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<List<EggEventCard>>"
+        },
+        "summary": "Egg events with only the signed-in player's own standing.</summary>"
       }
     }
   },
@@ -10109,7 +10121,7 @@
           "wrapper": null,
           "inner": "object"
         },
-        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX \u2192 aliased to OQUAKE2; ODUKE3D-RT \u2192 ODUKE3D; ODOOM3-BFG \u2192 ODOOM3.",
+        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX → aliased to OQUAKE2; ODUKE3D-RT → ODUKE3D; ODOOM3-BFG → ODOOM3.",
         "query": [
           "gameId"
         ]
@@ -11096,15 +11108,6 @@
   "PortalsController.cs": {
     "route_prefix": "api/portals",
     "ops": {
-      "CrossTime": {
-        "verb": "POST",
-        "route": "cross-time",
-        "routeParams": [],
-        "queryParams": [],
-        "requestType": "CrossTimeCommand",
-        "responseType": null,
-        "summary": "POST /api/portals/cross-time"
-      },
       "GetAllPortals": {
         "verb": "GET",
         "route": "",
@@ -11179,6 +11182,59 @@
           "inner": "object"
         },
         "summary": "Mark a portal as unlocked.  Called by OGEditor/OmniverseKernel when it detects the oasis_portal_unlock_{portalId}.json IPC file written by ogengine_notify_portal_unlock."
+      },
+      "Incubate": {
+        "verb": "POST",
+        "route": "~/api/eggs/incubate/{eggId:guid}",
+        "routeParams": [
+          {
+            "name": "eggId",
+            "type": "Guid"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "Egg"
+        },
+        "summary": "Registry for OASIS Omniverse portal endpoints.  Games register their portals on load and poll for unlock events.  When a quest triggers UnlockPortal the game calls ogengine_notify_portal_unlock which writes the IPC file; OGEditor/OmniverseKernel picks that up and posts here so other games can react."
+      },
+      "Arena": {
+        "verb": "POST",
+        "route": "~/api/pets/arena",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "ArenaCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "ArenaView"
+        },
+        "summary": null
+      },
+      "Care": {
+        "verb": "POST",
+        "route": "~/api/pets/care",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "SanctuaryCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "Pet"
+        },
+        "summary": null
+      },
+      "CrossTime": {
+        "verb": "POST",
+        "route": "cross-time",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "CrossTimeCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CrossTimeView"
+        },
+        "summary": null
       }
     }
   },

@@ -79,7 +79,7 @@ for (const file of files) {
   const rows = ops
     .map((op) => {
       const tokens = routeTokens(op.route);
-      const fullRoute = op.route ? `${op.prefix}/${op.route}` : op.prefix;
+      const fullRoute = op.route ? `${/^~?\//.test(op.route) ? op.route.replace(/^~?\//, '') : `${op.prefix}/${op.route}`}` : op.prefix;
       const queryCol = op.query.length ? op.query.map((q) => `\`${q}\``).join(', ') : '–';
       const bodyCol = op.bodyParam ? `\`${op.bodyParam}\`` : op.verb === 'GET' || op.verb === 'DELETE' ? '–' : 'remaining args';
       return `| \`${op.jsName}\` | ${op.verb} | \`${fullRoute}\` | ${tokens.length ? tokens.map((t) => `\`${t}\``).join(', ') : '–'} | ${queryCol} | ${bodyCol} |`;

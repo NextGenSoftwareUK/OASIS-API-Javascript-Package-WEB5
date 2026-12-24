@@ -33,6 +33,8 @@ class CompetitionModule {
     this.getMyStats = makeOperation(http, "api/competition", "GET", "stats/{competitionType}/{seasonType}");
     // POST api/competition/tournaments/{tournamentId}/join
     this.joinTournament = makeOperation(http, "api/competition", "POST", "tournaments/{tournamentId}/join");
+    // POST api/competition/my-egg-events
+    this.myEggEvents = makeOperation(http, "api/competition", "POST", "my-egg-events");
     // PUT api/competition/leagues/{competitionType}/{seasonType}
     this.publishLeagues = makeOperation(http, "api/competition", "PUT", "leagues/{competitionType}/{seasonType}");
     // PUT api/competition/tournaments

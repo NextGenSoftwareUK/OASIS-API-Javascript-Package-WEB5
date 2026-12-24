@@ -78,7 +78,8 @@ function makeOperation(http, routePrefix, verb, route, opts = {}) {
 
   return async function operation(args = {}, requestOptions = {}) {
     const { path, rest } = resolveRoute(route, args);
-    const fullPath = path ? `${routePrefix}/${path}` : routePrefix;
+    // ASP.NET's "~/api/..." (or a leading "/") replaces the controller prefix instead of adding to it.
+    const fullPath = /^~?\//.test(path) ? path.replace(/^~?\//, '') : path ? `${routePrefix}/${path}` : routePrefix;
 
     const query = {};
     for (const key of declaredQueryKeys) {

@@ -49,7 +49,7 @@ for (const file of files) {
     .map((op) => {
       const queryNote = op.query.length ? ` (query: ${op.query.join(', ')})` : '';
       const bodyNote = op.bodyParam ? ` (body: ${op.bodyParam})` : '';
-      return `  /** ${op.verb} ${op.prefix}/${op.route}${queryNote}${bodyNote} */\n  ${op.jsName}(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;`;
+      return `  /** ${op.verb} ${/^~?\//.test(op.route) ? op.route.replace(/^~?\//, '') : `${op.prefix}/${op.route}`}${queryNote}${bodyNote} */\n  ${op.jsName}(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;`;
     })
     .join('\n\n');
 

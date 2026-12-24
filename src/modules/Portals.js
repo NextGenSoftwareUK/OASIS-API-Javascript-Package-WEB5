@@ -15,12 +15,18 @@ class PortalsModule {
   constructor(http) {
     this._http = http;
 
+    // POST api/pets/arena
+    this.arena = makeOperation(http, "api/portals", "POST", "~/api/pets/arena");
+    // POST api/pets/care
+    this.care = makeOperation(http, "api/portals", "POST", "~/api/pets/care");
     // POST api/portals/cross-time
     this.crossTime = makeOperation(http, "api/portals", "POST", "cross-time");
     // GET api/portals/
     this.getAllPortals = makeOperation(http, "api/portals", "GET", "");
     // GET api/portals/{portalId}
     this.getPortal = makeOperation(http, "api/portals", "GET", "{portalId}");
+    // POST api/eggs/incubate/{eggId:guid}
+    this.incubate = makeOperation(http, "api/portals", "POST", "~/api/eggs/incubate/{eggId:guid}");
     // POST api/portals/{portalId}/lock
     this.lockPortal = makeOperation(http, "api/portals", "POST", "{portalId}/lock");
     // POST api/portals/

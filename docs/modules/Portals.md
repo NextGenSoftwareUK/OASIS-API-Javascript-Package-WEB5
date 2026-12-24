@@ -2,7 +2,7 @@
 
 Source controller: [`PortalsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/PortalsController.cs)
 Route prefix: `api/portals`
-6 operation(s).
+9 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -14,12 +14,15 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 
 | Method | HTTP | Route | Route params | Query params | Body |
 | --- | --- | --- | --- | --- | --- |
+| `arena` | POST | `api/pets/arena` | – | – | remaining args |
+| `care` | POST | `api/pets/care` | – | – | remaining args |
+| `crossTime` | POST | `api/portals/cross-time` | – | – | remaining args |
 | `getAllPortals` | GET | `api/portals` | – | – | – |
 | `getPortal` | GET | `api/portals/{portalId}` | `portalId` | – | – |
+| `incubate` | POST | `api/eggs/incubate/{eggId:guid}` | `eggId` | – | remaining args |
 | `lockPortal` | POST | `api/portals/{portalId}/lock` | `portalId` | – | remaining args |
 | `registerPortal` | POST | `api/portals` | – | – | remaining args |
 | `unlockPortal` | POST | `api/portals/{portalId}/unlock` | `portalId` | – | remaining args |
-| `crossTime` | POST | `api/portals/cross-time` | – | – | remaining args |
 
 ## Example
 
@@ -27,9 +30,9 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 const star = new STARClient({ baseUrl: '...' });
 star.setToken(jwtToken); // or: await star.auth.login({ username, password })
 
-const { isError, message, result } = await star.portals.getAllPortals({});
+const { isError, message, result } = await star.portals.arena({
+    /* ...other fields per the request body */
+  });
 if (isError) throw new Error(message);
 console.log(result);
 ```
-
-Use a new operationId for each turn. Keep it on retries. Only share session codes privately.

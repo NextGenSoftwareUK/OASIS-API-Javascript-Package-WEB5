@@ -4,6 +4,12 @@ import type { OASISResponse } from '../core/types';
 export declare class PortalsModule {
   constructor(http: unknown);
 
+  /** POST api/pets/arena */
+  arena(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/pets/care */
+  care(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/portals/cross-time */
   crossTime(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
@@ -12,6 +18,9 @@ export declare class PortalsModule {
 
   /** GET api/portals/{portalId} */
   getPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/eggs/incubate/{eggId:guid} */
+  incubate(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** POST api/portals/{portalId}/lock */
   lockPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
