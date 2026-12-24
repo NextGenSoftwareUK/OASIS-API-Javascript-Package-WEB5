@@ -2,7 +2,7 @@
 
 Source controller: [`PortalsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/PortalsController.cs)
 Route prefix: `api/portals`
-5 operation(s).
+6 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -19,6 +19,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `lockPortal` | POST | `api/portals/{portalId}/lock` | `portalId` | – | remaining args |
 | `registerPortal` | POST | `api/portals` | – | – | remaining args |
 | `unlockPortal` | POST | `api/portals/{portalId}/unlock` | `portalId` | – | remaining args |
+| `crossTime` | POST | `api/portals/cross-time` | – | – | remaining args |
 
 ## Example
 
@@ -30,3 +31,5 @@ const { isError, message, result } = await star.portals.getAllPortals({});
 if (isError) throw new Error(message);
 console.log(result);
 ```
+
+Use a new operationId for each turn. Keep it on retries. Only share session codes privately.

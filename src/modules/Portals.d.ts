@@ -4,6 +4,9 @@ import type { OASISResponse } from '../core/types';
 export declare class PortalsModule {
   constructor(http: unknown);
 
+  /** POST api/portals/cross-time */
+  crossTime(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** GET api/portals/ */
   getAllPortals(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

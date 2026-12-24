@@ -11096,6 +11096,15 @@
   "PortalsController.cs": {
     "route_prefix": "api/portals",
     "ops": {
+      "CrossTime": {
+        "verb": "POST",
+        "route": "cross-time",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "CrossTimeCommand",
+        "responseType": null,
+        "summary": "POST /api/portals/cross-time"
+      },
       "GetAllPortals": {
         "verb": "GET",
         "route": "",

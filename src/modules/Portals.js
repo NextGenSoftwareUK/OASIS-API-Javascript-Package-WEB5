@@ -15,6 +15,8 @@ class PortalsModule {
   constructor(http) {
     this._http = http;
 
+    // POST api/portals/cross-time
+    this.crossTime = makeOperation(http, "api/portals", "POST", "cross-time");
     // GET api/portals/
     this.getAllPortals = makeOperation(http, "api/portals", "GET", "");
     // GET api/portals/{portalId}
