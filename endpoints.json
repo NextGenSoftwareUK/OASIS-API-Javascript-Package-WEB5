@@ -14005,5 +14005,28 @@
         "summary": "GET /api/starnet/{type}/{id}/package"
       }
     }
+  },
+  "StoreController.cs": {
+    "route_prefix": "api/store",
+    "ops": {
+      "GetStoreSummary": {
+        "verb": "GET",
+        "route": "summary",
+        "routeParams": [],
+        "queryParams": [
+          {
+            "name": "top",
+            "type": "int",
+            "optional": true
+          }
+        ],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "StoreSummary"
+        },
+        "summary": "Counts and most downloaded public items of every STARNET catalogue."
+      }
+    }
   }
 }
