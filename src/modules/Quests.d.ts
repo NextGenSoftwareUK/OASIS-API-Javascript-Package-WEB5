@@ -31,6 +31,9 @@ export declare class QuestsModule {
   /** POST api/quests/objectives/complete */
   completeQuestObjectiveByIdentifiers(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/quests/count-for-avatar */
+  countQuestsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/quests/ */
   createIQuest(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

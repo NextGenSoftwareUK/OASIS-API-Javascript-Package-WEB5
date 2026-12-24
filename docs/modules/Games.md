@@ -2,7 +2,7 @@
 
 Source controller: [`GamesController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/GamesController.cs)
 Route prefix: `api/games`
-55 operation(s).
+57 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -18,6 +18,8 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `addItemToInventory` | POST | `api/games/shared-inventory/add` | – | – | remaining args |
 | `bindKeys` | POST | `api/games/{gameId}/input/bind-keys` | `gameId` | – | remaining args |
 | `cloneGame` | POST | `api/games/{id}/clone` | `id` | – | remaining args |
+| `countGames` | GET | `api/games/count` | – | – | – |
+| `countGamesForAvatar` | GET | `api/games/count-for-avatar` | – | – | – |
 | `createGame` | POST | `api/games` | – | – | remaining args |
 | `createGameWithOptions` | POST | `api/games/create` | – | – | remaining args |
 | `deactivateGame` | POST | `api/games/{id}/deactivate` | `id` | `version` | remaining args |

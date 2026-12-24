@@ -33,6 +33,7 @@ const { TemplatesModule } = require('./Templates');
 const { ZomesModule } = require('./Zomes');
 const { ZomesMetaDataModule } = require('./ZomesMetaData');
 const { StarnetModule } = require('./Starnet');
+const { StoreModule } = require('./Store');
 
 /**
  * Attaches every generated module to the client under its lowerCamel controller
@@ -73,6 +74,7 @@ function attachGeneratedModules(client, http) {
   client.zomes = client.zomes || new ZomesModule(http);
   client.zomesMetaData = client.zomesMetaData || new ZomesMetaDataModule(http);
   client.starnet = client.starnet || new StarnetModule(http);
+  client.store = client.store || new StoreModule(http);
   return client;
 }
 

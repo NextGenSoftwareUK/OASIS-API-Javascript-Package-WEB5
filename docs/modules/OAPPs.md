@@ -2,7 +2,7 @@
 
 Source controller: [`OAPPsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/OAPPsController.cs)
 Route prefix: `api/oAPPs`
-21 operation(s).
+22 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -16,6 +16,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | --- | --- | --- | --- | --- | --- |
 | `activateOAPP` | POST | `api/oAPPs/{id}/activate` | `id` | `version` | remaining args |
 | `cloneOAPP` | POST | `api/oAPPs/{id}/clone` | `id` | – | remaining args |
+| `countOAPPsForAvatar` | GET | `api/oAPPs/count-for-avatar` | – | – | – |
 | `createOAPP` | POST | `api/oAPPs` | – | – | remaining args |
 | `createOAPPWithOptions` | POST | `api/oAPPs/create` | – | – | remaining args |
 | `deactivateOAPP` | POST | `api/oAPPs/{id}/deactivate` | `id` | `version` | remaining args |

@@ -16,6 +16,12 @@ export declare class GamesModule {
   /** POST api/games/{id}/clone */
   cloneGame(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/games/count */
+  countGames(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** GET api/games/count-for-avatar */
+  countGamesForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/games/ */
   createGame(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

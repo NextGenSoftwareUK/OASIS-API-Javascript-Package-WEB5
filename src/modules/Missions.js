@@ -21,6 +21,8 @@ class MissionsModule {
     this.cloneMission = makeOperation(http, "api/missions", "POST", "{id}/clone");
     // POST api/missions/{id}/complete (body: completionNotes)
     this.completeMission = makeOperation(http, "api/missions", "POST", "{id}/complete", {"bodyParam":"completionNotes"});
+    // GET api/missions/count-for-avatar
+    this.countMissionsForAvatar = makeOperation(http, "api/missions", "GET", "count-for-avatar");
     // POST api/missions/
     this.createMission = makeOperation(http, "api/missions", "POST", "");
     // POST api/missions/create

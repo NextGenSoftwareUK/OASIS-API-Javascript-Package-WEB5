@@ -29,6 +29,7 @@ import type { RuntimesModule } from './src/modules/Runtimes';
 import type { STARModule } from './src/modules/STAR';
 import type { SpawnEventsModule } from './src/modules/SpawnEvents';
 import type { StarnetModule } from './src/modules/Starnet';
+import type { StoreModule } from './src/modules/Store';
 import type { TeleportModule } from './src/modules/Teleport';
 import type { TemplatesModule } from './src/modules/Templates';
 import type { ZomesModule } from './src/modules/Zomes';
@@ -95,6 +96,7 @@ export declare class STARClient {
   readonly sTAR: STARModule;
   readonly spawnEvents: SpawnEventsModule;
   readonly starnet: StarnetModule;
+  readonly store: StoreModule;
   readonly teleport: TeleportModule;
   readonly templates: TemplatesModule;
   readonly zomes: ZomesModule;

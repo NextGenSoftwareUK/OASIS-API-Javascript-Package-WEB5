@@ -4,7 +4,7 @@ Generated from `src/modules/*.js` by `scripts/generate-docs.js`. Regenerate
 after running `node scripts/generate-modules.js` against an updated
 `endpoints.json` so the docs never drift from the actual code.
 
-- [Module Reference](#module-reference) (32 modules, 639 operations)
+- [Module Reference](#module-reference) (33 modules, 645 operations)
 
 ## Module Reference
 
@@ -17,7 +17,7 @@ after running `node scripts/generate-modules.js` against an updated
 | [`star.chapters`](modules/Chapters.md) | `api/chapters` | 20 |
 | [`star.competition`](modules/Competition.md) | `api/competition` | 11 |
 | [`star.cosmic`](modules/Cosmic.md) | `api/cosmic` | 72 |
-| [`star.games`](modules/Games.md) | `api/games` | 55 |
+| [`star.games`](modules/Games.md) | `api/games` | 57 |
 | [`star.geoHotSpots`](modules/GeoHotSpots.md) | `api/geoHotSpots` | 22 |
 | [`star.geoNFTs`](modules/GeoNFTs.md) | `api/geoNFTs` | 22 |
 | [`star.health`](modules/Health.md) | `api/health` | 2 |
@@ -26,18 +26,19 @@ after running `node scripts/generate-modules.js` against an updated
 | [`star.inventoryItems`](modules/InventoryItems.md) | `api/inventoryItems` | 21 |
 | [`star.libraries`](modules/Libraries.md) | `api/libraries` | 22 |
 | [`star.mapEntities`](modules/MapEntities.md) | `api/maps` | 2 |
-| [`star.missions`](modules/Missions.md) | `api/missions` | 27 |
+| [`star.missions`](modules/Missions.md) | `api/missions` | 28 |
 | [`star.nFTs`](modules/NFTs.md) | `api/nFTs` | 21 |
-| [`star.oAPPs`](modules/OAPPs.md) | `api/oAPPs` | 21 |
+| [`star.oAPPs`](modules/OAPPs.md) | `api/oAPPs` | 22 |
 | [`star.oAssets`](modules/OAssets.md) | `api/oAssets` | 1 |
 | [`star.parks`](modules/Parks.md) | `api/parks` | 22 |
 | [`star.plugins`](modules/Plugins.md) | `api/plugins` | 24 |
 | [`star.portals`](modules/Portals.md) | `api/portals` | 5 |
-| [`star.quests`](modules/Quests.md) | `api/quests` | 43 |
+| [`star.quests`](modules/Quests.md) | `api/quests` | 44 |
 | [`star.runtimes`](modules/Runtimes.md) | `api/runtimes` | 26 |
 | [`star.sTAR`](modules/STAR.md) | `api/sTAR` | 4 |
 | [`star.spawnEvents`](modules/SpawnEvents.md) | `api/spawn-events` | 3 |
 | [`star.starnet`](modules/Starnet.md) | `api/starnet` | 3 |
+| [`star.store`](modules/Store.md) | `api/store` | 1 |
 | [`star.teleport`](modules/Teleport.md) | `api/teleport` | 2 |
 | [`star.templates`](modules/Templates.md) | `api/templates` | 22 |
 | [`star.zomes`](modules/Zomes.md) | `api/zomes` | 22 |

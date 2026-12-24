@@ -10,6 +10,9 @@ export declare class OAPPsModule {
   /** POST api/oAPPs/{id}/clone */
   cloneOAPP(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/oAPPs/count-for-avatar */
+  countOAPPsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/oAPPs/ */
   createOAPP(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

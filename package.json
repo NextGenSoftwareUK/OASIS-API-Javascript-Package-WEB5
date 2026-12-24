@@ -14,6 +14,13 @@
       "import": "./index.mjs",
       "require": "./index.js"
     },
+    "./client/http": {
+      "default": "./src/core/httpClient.js"
+    },
+    "./modules/*": {
+      "types": "./src/modules/*.d.ts",
+      "default": "./src/modules/*.js"
+    },
     "./package.json": "./package.json"
   },
   "engines": {
@@ -30,7 +37,7 @@
     "generate": "node scripts/generate-modules.js",
     "docs": "node scripts/generate-docs.js",
     "types": "node scripts/generate-types.js",
-    "test": "node --test test/smoke.test.js test/idempotency.test.js test/path-escaping.test.js"
+    "test": "node --test test/smoke.test.js test/idempotency.test.js test/path-escaping.test.js test/package-shape.test.js"
   },
   "repository": {
     "type": "git",
@@ -116,5 +123,6 @@
     "Our-World-Geo-Location/AR/IR/Map-UI-(Game-of-Games-Engine)",
     "One-World-Open-World-MMO-(VR)-UI-(Game-of-Games-Engine)",
     "More Coming..."
-  ]
+  ],
+  "sideEffects": false
 }
