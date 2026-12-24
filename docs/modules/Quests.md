@@ -2,7 +2,7 @@
 
 Source controller: [`QuestsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/QuestsController.cs)
 Route prefix: `api/quests`
-43 operation(s).
+44 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -23,6 +23,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `completeQuest` | POST | `api/quests/{id}/complete` | `id` | – | `completionNotes` |
 | `completeQuestObjective` | POST | `api/quests/{id}/objectives/{objectiveId}/complete` | `id`, `objectiveId` | – | remaining args |
 | `completeQuestObjectiveByIdentifiers` | POST | `api/quests/objectives/complete` | – | – | remaining args |
+| `countQuestsForAvatar` | GET | `api/quests/count-for-avatar` | – | – | – |
 | `createIQuest` | POST | `api/quests` | – | – | remaining args |
 | `createQuestWithOptions` | POST | `api/quests/create` | – | – | remaining args |
 | `deactivateQuest` | POST | `api/quests/{id}/deactivate` | `id` | `version` | remaining args |

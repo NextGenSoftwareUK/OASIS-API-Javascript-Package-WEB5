@@ -2,7 +2,7 @@
 
 Source controller: [`MissionsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/MissionsController.cs)
 Route prefix: `api/missions`
-27 operation(s).
+28 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -17,6 +17,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `activateMission` | POST | `api/missions/{id}/activate` | `id` | `version` | remaining args |
 | `cloneMission` | POST | `api/missions/{id}/clone` | `id` | – | remaining args |
 | `completeMission` | POST | `api/missions/{id}/complete` | `id` | – | `completionNotes` |
+| `countMissionsForAvatar` | GET | `api/missions/count-for-avatar` | – | – | – |
 | `createMission` | POST | `api/missions` | – | – | remaining args |
 | `createMissionWithOptions` | POST | `api/missions/create` | – | – | remaining args |
 | `deactivateMission` | POST | `api/missions/{id}/deactivate` | `id` | `version` | remaining args |

@@ -13,6 +13,9 @@ export declare class MissionsModule {
   /** POST api/missions/{id}/complete (body: completionNotes) */
   completeMission(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/missions/count-for-avatar */
+  countMissionsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/missions/ */
   createMission(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

@@ -4965,7 +4965,18 @@
         "verb": "GET",
         "route": "",
         "routeParams": [],
-        "queryParams": [],
+        "queryParams": [
+          {
+            "name": "limit",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "offset",
+            "type": "int",
+            "optional": true
+          }
+        ],
         "requestType": null,
         "responseType": {
           "wrapper": null,
@@ -5286,6 +5297,16 @@
           },
           {
             "name": "version",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "limit",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "offset",
             "type": "int",
             "optional": true
           }
@@ -5783,6 +5804,30 @@
           "inner": "IActionResult"
         },
         "summary": "Updates an existing game."
+      },
+      "CountGamesForAvatar": {
+        "verb": "GET",
+        "route": "count-for-avatar",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "int"
+        },
+        "summary": "How many games the avatar has."
+      },
+      "CountGames": {
+        "verb": "GET",
+        "route": "count",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "int"
+        },
+        "summary": "How many games the games list returns."
       }
     }
   },
@@ -8991,6 +9036,16 @@
             "name": "version",
             "type": "int",
             "optional": true
+          },
+          {
+            "name": "limit",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "offset",
+            "type": "int",
+            "optional": true
           }
         ],
         "requestType": null,
@@ -9211,6 +9266,18 @@
           "inner": "IActionResult"
         },
         "summary": "Updates an existing mission by its unique identifier."
+      },
+      "CountMissionsForAvatar": {
+        "verb": "GET",
+        "route": "count-for-avatar",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "int"
+        },
+        "summary": "How many missions the avatar has."
       }
     }
   },
@@ -9880,7 +9947,18 @@
         "verb": "GET",
         "route": "load-all-for-avatar",
         "routeParams": [],
-        "queryParams": [],
+        "queryParams": [
+          {
+            "name": "limit",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "offset",
+            "type": "int",
+            "optional": true
+          }
+        ],
         "requestType": null,
         "responseType": {
           "wrapper": null,
@@ -10087,6 +10165,18 @@
           "inner": "IActionResult"
         },
         "summary": null
+      },
+      "CountOAPPsForAvatar": {
+        "verb": "GET",
+        "route": "count-for-avatar",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "int"
+        },
+        "summary": "How many OAPPs the avatar has."
       }
     }
   },
@@ -10109,7 +10199,7 @@
           "wrapper": null,
           "inner": "object"
         },
-        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX \u2192 aliased to OQUAKE2; ODUKE3D-RT \u2192 ODUKE3D; ODOOM3-BFG \u2192 ODOOM3.",
+        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX → aliased to OQUAKE2; ODUKE3D-RT → ODUKE3D; ODOOM3-BFG → ODOOM3.",
         "query": [
           "gameId"
         ]
@@ -11482,7 +11572,18 @@
         "verb": "GET",
         "route": "all-for-avatar",
         "routeParams": [],
-        "queryParams": [],
+        "queryParams": [
+          {
+            "name": "limit",
+            "type": "int",
+            "optional": true
+          },
+          {
+            "name": "offset",
+            "type": "int",
+            "optional": true
+          }
+        ],
         "requestType": null,
         "responseType": {
           "wrapper": null,
@@ -12006,6 +12107,18 @@
         "requestType": null,
         "responseType": null,
         "summary": "POST /api/Quests/{id}/start"
+      },
+      "CountQuestsForAvatar": {
+        "verb": "GET",
+        "route": "count-for-avatar",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "int"
+        },
+        "summary": "How many quests the avatar has."
       }
     }
   },

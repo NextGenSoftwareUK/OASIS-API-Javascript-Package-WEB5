@@ -23,6 +23,10 @@ class GamesModule {
     this.bindKeys = makeOperation(http, "api/games", "POST", "{gameId}/input/bind-keys");
     // POST api/games/{id}/clone
     this.cloneGame = makeOperation(http, "api/games", "POST", "{id}/clone");
+    // GET api/games/count
+    this.countGames = makeOperation(http, "api/games", "GET", "count");
+    // GET api/games/count-for-avatar
+    this.countGamesForAvatar = makeOperation(http, "api/games", "GET", "count-for-avatar");
     // POST api/games/
     this.createGame = makeOperation(http, "api/games", "POST", "");
     // POST api/games/create

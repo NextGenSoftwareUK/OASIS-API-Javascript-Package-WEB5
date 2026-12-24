@@ -19,6 +19,8 @@ class OAPPsModule {
     this.activateOAPP = makeOperation(http, "api/oAPPs", "POST", "{id}/activate", {"query":["version"]});
     // POST api/oAPPs/{id}/clone
     this.cloneOAPP = makeOperation(http, "api/oAPPs", "POST", "{id}/clone");
+    // GET api/oAPPs/count-for-avatar
+    this.countOAPPsForAvatar = makeOperation(http, "api/oAPPs", "GET", "count-for-avatar");
     // POST api/oAPPs/
     this.createOAPP = makeOperation(http, "api/oAPPs", "POST", "");
     // POST api/oAPPs/create

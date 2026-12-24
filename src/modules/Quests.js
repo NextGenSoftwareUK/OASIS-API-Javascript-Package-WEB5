@@ -33,6 +33,8 @@ class QuestsModule {
     this.completeQuestObjective = makeOperation(http, "api/quests", "POST", "{id}/objectives/{objectiveId}/complete");
     // POST api/quests/objectives/complete
     this.completeQuestObjectiveByIdentifiers = makeOperation(http, "api/quests", "POST", "objectives/complete");
+    // GET api/quests/count-for-avatar
+    this.countQuestsForAvatar = makeOperation(http, "api/quests", "GET", "count-for-avatar");
     // POST api/quests/
     this.createIQuest = makeOperation(http, "api/quests", "POST", "");
     // POST api/quests/create
