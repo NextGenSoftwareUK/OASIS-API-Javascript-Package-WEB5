@@ -9698,6 +9698,48 @@
   "OAPPsController.cs": {
     "route_prefix": "api/oAPPs",
     "ops": {
+      "DeployOAPPRuntime": {
+        "verb": "POST",
+        "route": "{id}/runtime/{versionSequence}",
+        "routeParams": [
+          {
+            "name": "id",
+            "type": "Guid"
+          },
+          {
+            "name": "versionSequence",
+            "type": "int"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": null,
+          "inner": "IActionResult"
+        },
+        "summary": "Register an owned, published package on the STAR declarative runtime.</summary>"
+      },
+      "GetOAPPRuntime": {
+        "verb": "GET",
+        "route": "{id}/runtime/{versionSequence}",
+        "routeParams": [
+          {
+            "name": "id",
+            "type": "Guid"
+          },
+          {
+            "name": "versionSequence",
+            "type": "int"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": null,
+          "inner": "IActionResult"
+        },
+        "summary": "Read the owner's persisted runtime registration for an exact release.</summary>"
+      },
       "ActivateOAPP": {
         "verb": "POST",
         "route": "{id}/activate",

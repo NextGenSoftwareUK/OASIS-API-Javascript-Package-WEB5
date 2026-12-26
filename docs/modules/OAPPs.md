@@ -2,7 +2,7 @@
 
 Source controller: [`OAPPsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/OAPPsController.cs)
 Route prefix: `api/oAPPs`
-21 operation(s).
+23 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -20,10 +20,12 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `createOAPPWithOptions` | POST | `api/oAPPs/create` | – | – | remaining args |
 | `deactivateOAPP` | POST | `api/oAPPs/{id}/deactivate` | `id` | `version` | remaining args |
 | `deleteOAPP` | DELETE | `api/oAPPs/{id}` | `id` | – | – |
+| `deployOAPPRuntime` | POST | `api/oAPPs/{id}/runtime/{versionSequence}` | `id`, `versionSequence` | – | remaining args |
 | `downloadOAPP` | POST | `api/oAPPs/{id}/download` | `id` | – | remaining args |
 | `editOAPP` | PUT | `api/oAPPs/{id}/edit` | `id` | – | remaining args |
 | `getAllOAPPs` | GET | `api/oAPPs` | – | – | – |
 | `getOAPP` | GET | `api/oAPPs/{id}` | `id` | – | – |
+| `getOAPPRuntime` | GET | `api/oAPPs/{id}/runtime/{versionSequence}` | `id`, `versionSequence` | – | – |
 | `getOAPPVersions` | GET | `api/oAPPs/{id}/versions` | `id` | – | – |
 | `loadAllOAPPsForAvatar` | GET | `api/oAPPs/load-all-for-avatar` | – | – | – |
 | `loadOAPPFromPath` | GET | `api/oAPPs/load-from-path` | – | `path` | – |

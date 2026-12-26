@@ -4,7 +4,7 @@ Generated from `src/modules/*.js` by `scripts/generate-docs.js`. Regenerate
 after running `node scripts/generate-modules.js` against an updated
 `endpoints.json` so the docs never drift from the actual code.
 
-- [Module Reference](#module-reference) (32 modules, 644 operations)
+- [Module Reference](#module-reference) (32 modules, 646 operations)
 
 ## Module Reference
 
@@ -28,7 +28,7 @@ after running `node scripts/generate-modules.js` against an updated
 | [`star.mapEntities`](modules/MapEntities.md) | `api/maps` | 2 |
 | [`star.missions`](modules/Missions.md) | `api/missions` | 27 |
 | [`star.nFTs`](modules/NFTs.md) | `api/nFTs` | 21 |
-| [`star.oAPPs`](modules/OAPPs.md) | `api/oAPPs` | 21 |
+| [`star.oAPPs`](modules/OAPPs.md) | `api/oAPPs` | 23 |
 | [`star.oAssets`](modules/OAssets.md) | `api/oAssets` | 1 |
 | [`star.parks`](modules/Parks.md) | `api/parks` | 22 |
 | [`star.plugins`](modules/Plugins.md) | `api/plugins` | 24 |

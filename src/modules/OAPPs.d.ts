@@ -22,6 +22,9 @@ export declare class OAPPsModule {
   /** DELETE api/oAPPs/{id} */
   deleteOAPP(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** POST api/oAPPs/{id}/runtime/{versionSequence} */
+  deployOAPPRuntime(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/oAPPs/{id}/download */
   downloadOAPP(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
@@ -33,6 +36,9 @@ export declare class OAPPsModule {
 
   /** GET api/oAPPs/{id} */
   getOAPP(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** GET api/oAPPs/{id}/runtime/{versionSequence} */
+  getOAPPRuntime(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** GET api/oAPPs/{id}/versions */
   getOAPPVersions(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;

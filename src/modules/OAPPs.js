@@ -27,6 +27,8 @@ class OAPPsModule {
     this.deactivateOAPP = makeOperation(http, "api/oAPPs", "POST", "{id}/deactivate", {"query":["version"]});
     // DELETE api/oAPPs/{id}
     this.deleteOAPP = makeOperation(http, "api/oAPPs", "DELETE", "{id}");
+    // POST api/oAPPs/{id}/runtime/{versionSequence}
+    this.deployOAPPRuntime = makeOperation(http, "api/oAPPs", "POST", "{id}/runtime/{versionSequence}");
     // POST api/oAPPs/{id}/download
     this.downloadOAPP = makeOperation(http, "api/oAPPs", "POST", "{id}/download");
     // PUT api/oAPPs/{id}/edit
@@ -35,6 +37,8 @@ class OAPPsModule {
     this.getAllOAPPs = makeOperation(http, "api/oAPPs", "GET", "");
     // GET api/oAPPs/{id}
     this.getOAPP = makeOperation(http, "api/oAPPs", "GET", "{id}");
+    // GET api/oAPPs/{id}/runtime/{versionSequence}
+    this.getOAPPRuntime = makeOperation(http, "api/oAPPs", "GET", "{id}/runtime/{versionSequence}");
     // GET api/oAPPs/{id}/versions
     this.getOAPPVersions = makeOperation(http, "api/oAPPs", "GET", "{id}/versions");
     // GET api/oAPPs/load-all-for-avatar
