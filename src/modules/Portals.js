@@ -27,10 +27,20 @@ class PortalsModule {
     this.getPortal = makeOperation(http, "api/portals", "GET", "{portalId}");
     // POST api/eggs/incubate/{eggId:guid}
     this.incubate = makeOperation(http, "api/portals", "POST", "~/api/eggs/incubate/{eggId:guid}");
+    // POST api/portals/journey
+    this.journey = makeOperation(http, "api/portals", "POST", "journey");
+    // POST api/portals/light-zones (body: sites)
+    this.lightZones = makeOperation(http, "api/portals", "POST", "light-zones", {"bodyParam":"sites"});
     // POST api/portals/{portalId}/lock
     this.lockPortal = makeOperation(http, "api/portals", "POST", "{portalId}/lock");
+    // GET api/portals/planet-light
+    this.readPlanetLight = makeOperation(http, "api/portals", "GET", "planet-light");
     // POST api/portals/
     this.registerPortal = makeOperation(http, "api/portals", "POST", "");
+    // POST api/portals/light-mission
+    this.restoreLight = makeOperation(http, "api/portals", "POST", "light-mission");
+    // GET api/pets/species/v1
+    this.speciesV1 = makeOperation(http, "api/portals", "GET", "~/api/pets/species/v1");
     // POST api/portals/{portalId}/unlock
     this.unlockPortal = makeOperation(http, "api/portals", "POST", "{portalId}/unlock");
   }

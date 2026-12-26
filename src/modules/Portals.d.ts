@@ -22,11 +22,26 @@ export declare class PortalsModule {
   /** POST api/eggs/incubate/{eggId:guid} */
   incubate(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** POST api/portals/journey */
+  journey(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/portals/light-zones (body: sites) */
+  lightZones(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/portals/{portalId}/lock */
   lockPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/portals/planet-light */
+  readPlanetLight(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/portals/ */
   registerPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/portals/light-mission */
+  restoreLight(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** GET api/pets/species/v1 */
+  speciesV1(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** POST api/portals/{portalId}/unlock */
   unlockPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;

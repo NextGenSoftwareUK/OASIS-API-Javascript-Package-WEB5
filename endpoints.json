@@ -11235,6 +11235,67 @@
           "inner": "CrossTimeView"
         },
         "summary": null
+      },
+      "Journey": {
+        "verb": "POST",
+        "route": "journey",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "JourneyCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "WorldJourney"
+        },
+        "summary": null
+      },
+      "SpeciesV1": {
+        "verb": "GET",
+        "route": "~/api/pets/species/v1",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CompanionGuide[]"
+        },
+        "summary": null
+      },
+      "ReadPlanetLight": {
+        "verb": "GET",
+        "route": "planet-light",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "PlanetLight"
+        },
+        "summary": null
+      },
+      "LightZones": {
+        "verb": "POST",
+        "route": "light-zones",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "string[]",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "string[]"
+        },
+        "summary": null,
+        "bodyParam": "sites"
+      },
+      "RestoreLight": {
+        "verb": "POST",
+        "route": "light-mission",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "LightCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "LightMission"
+        },
+        "summary": null
       }
     }
   },

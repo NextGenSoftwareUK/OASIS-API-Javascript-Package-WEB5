@@ -4,7 +4,7 @@ Generated from `src/modules/*.js` by `scripts/generate-docs.js`. Regenerate
 after running `node scripts/generate-modules.js` against an updated
 `endpoints.json` so the docs never drift from the actual code.
 
-- [Module Reference](#module-reference) (32 modules, 644 operations)
+- [Module Reference](#module-reference) (32 modules, 649 operations)
 
 ## Module Reference
 
@@ -32,7 +32,7 @@ after running `node scripts/generate-modules.js` against an updated
 | [`star.oAssets`](modules/OAssets.md) | `api/oAssets` | 1 |
 | [`star.parks`](modules/Parks.md) | `api/parks` | 22 |
 | [`star.plugins`](modules/Plugins.md) | `api/plugins` | 24 |
-| [`star.portals`](modules/Portals.md) | `api/portals` | 9 |
+| [`star.portals`](modules/Portals.md) | `api/portals` | 14 |
 | [`star.quests`](modules/Quests.md) | `api/quests` | 43 |
 | [`star.runtimes`](modules/Runtimes.md) | `api/runtimes` | 26 |
 | [`star.sTAR`](modules/STAR.md) | `api/sTAR` | 4 |
