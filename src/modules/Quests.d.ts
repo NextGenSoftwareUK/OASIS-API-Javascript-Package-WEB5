@@ -52,6 +52,8 @@ export declare class QuestsModule {
   /** GET api/quests/ */
   getAllIQuests(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/quests/adventures */
+  getAdventures(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
   /** GET api/quests/all-for-avatar */
   getAllQuestsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

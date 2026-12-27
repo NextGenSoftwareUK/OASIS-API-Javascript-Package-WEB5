@@ -46,3 +46,10 @@ test('competition reads scores and submits a clan name as a JSON string without 
     method: 'GET', url: 'api/competition/combat-sprint', body: undefined
   });
 });
+
+test('reads adventures for the signed-in avatar without supplying progress', async () => {
+  const { QuestsModule } = require('../src/modules/Quests');
+  assert.deepEqual(await new QuestsModule(http).getAdventures(), {
+    method: 'GET', url: 'api/quests/adventures', body: undefined
+  });
+});

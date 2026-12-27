@@ -30,6 +30,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `downloadQuest` | POST | `api/quests/{id}/download` | `id` | `version`, `downloadPath`, `reInstall` | remaining args |
 | `editQuest` | POST | `api/quests/{id}/edit` | `id` | – | remaining args |
 | `getAllIQuests` | GET | `api/quests` | – | – | – |
+| `getAdventures` | GET | `api/quests/adventures` | – | – | – |
 | `getAllQuestsForAvatar` | GET | `api/quests/all-for-avatar` | – | – | – |
 | `getAllQuestsForAvatarGame` | GET | `api/quests/all-for-avatar/game` | – | – | – |
 | `getFirstObjectiveActivationEvents` | GET | `api/quests/{id}/first-objective-events` | `id` | – | – |
