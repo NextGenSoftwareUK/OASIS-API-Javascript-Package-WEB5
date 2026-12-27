@@ -15,6 +15,8 @@ class CompetitionModule {
   constructor(http) {
     this._http = http;
 
+    // GET api/competition/combat-sprint
+    this.combatSprint = makeOperation(http, "api/competition", "GET", "combat-sprint");
     // GET api/competition/tournaments (query: competitionType)
     this.getActiveTournaments = makeOperation(http, "api/competition", "GET", "tournaments", {"query":["competitionType"]});
     // GET api/competition/leagues/{competitionType}/{seasonType}
@@ -31,9 +33,7 @@ class CompetitionModule {
     this.getMyRank = makeOperation(http, "api/competition", "GET", "my-rank/{competitionType}/{seasonType}");
     // GET api/competition/stats/{competitionType}/{seasonType}
     this.getMyStats = makeOperation(http, "api/competition", "GET", "stats/{competitionType}/{seasonType}");
-    // GET api/competition/combat-sprint
-    this.combatSprint = makeOperation(http, "api/competition", "GET", "combat-sprint");
-    // POST api/competition/rescue-cup/{week}/clan
+    // POST api/competition/rescue-cup/{week}/clan (body: name)
     this.joinClanCup = makeOperation(http, "api/competition", "POST", "rescue-cup/{week}/clan", {"bodyParam":"name"});
     // POST api/competition/rescue-cup/{week}/join
     this.joinRescueCup = makeOperation(http, "api/competition", "POST", "rescue-cup/{week}/join");

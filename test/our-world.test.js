@@ -53,3 +53,18 @@ test('reads adventures for the signed-in avatar without supplying progress', asy
     method: 'GET', url: 'api/quests/adventures', body: undefined
   });
 });
+
+test('calendar and competition routes survive module regeneration', () => {
+  const catalog = require('../endpoints.json');
+  for (const [controller, name, verb, route] of [
+    ['Quests', 'GetAdventures', 'GET', 'adventures'],
+    ['Competition', 'CombatSprint', 'GET', 'combat-sprint'],
+    ['Competition', 'JoinClanCup', 'POST', 'rescue-cup/{week}/clan'],
+    ['Portals', 'CrossTime', 'POST', 'cross-time']
+  ]) {
+    const op = catalog[controller + 'Controller.cs'].ops[name];
+    assert.ok(op, name);
+    assert.equal(op.verb, verb);
+    assert.equal(op.route, route);
+  }
+});

@@ -4,6 +4,9 @@ import type { OASISResponse } from '../core/types';
 export declare class CompetitionModule {
   constructor(http: unknown);
 
+  /** GET api/competition/combat-sprint */
+  combatSprint(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** GET api/competition/tournaments (query: competitionType) */
   getActiveTournaments(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
@@ -28,11 +31,8 @@ export declare class CompetitionModule {
   /** GET api/competition/stats/{competitionType}/{seasonType} */
   getMyStats(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
-  /** GET api/competition/combat-sprint */
-  combatSprint(args?: Record<string, never>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
-
-  /** POST api/competition/rescue-cup/{week}/clan */
-  joinClanCup(args: { week: string, name: string }, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+  /** POST api/competition/rescue-cup/{week}/clan (body: name) */
+  joinClanCup(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** POST api/competition/rescue-cup/{week}/join */
   joinRescueCup(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;

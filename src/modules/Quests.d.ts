@@ -49,11 +49,12 @@ export declare class QuestsModule {
   /** POST api/quests/{id}/edit */
   editQuest(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/quests/adventures */
+  getAdventures(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** GET api/quests/ */
   getAllIQuests(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
-  /** GET api/quests/adventures */
-  getAdventures(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
   /** GET api/quests/all-for-avatar */
   getAllQuestsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
