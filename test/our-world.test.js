@@ -26,3 +26,11 @@ test('egg routes keep their own prefix', async () => {
   assert.equal((await new PortalsModule(http).incubate({ eggId: id })).url, 'api/eggs/incubate/' + id);
   assert.equal((await new CompetitionModule(http).myEggEvents({})).url, 'api/competition/my-egg-events');
 });
+
+test('Rescue Cup reads and joins as the signed-in avatar without sending an identity', async () => {
+  const cup = new CompetitionModule(http);
+  assert.deepEqual(await cup.rescueCup({}), { method: 'GET', url: 'api/competition/rescue-cup', body: undefined });
+  assert.deepEqual(await cup.joinRescueCup({ week: '20261220' }), {
+    method: 'POST', url: 'api/competition/rescue-cup/20261220/join', body: undefined
+  });
+});

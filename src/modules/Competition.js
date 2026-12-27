@@ -31,6 +31,8 @@ class CompetitionModule {
     this.getMyRank = makeOperation(http, "api/competition", "GET", "my-rank/{competitionType}/{seasonType}");
     // GET api/competition/stats/{competitionType}/{seasonType}
     this.getMyStats = makeOperation(http, "api/competition", "GET", "stats/{competitionType}/{seasonType}");
+    // POST api/competition/rescue-cup/{week}/join
+    this.joinRescueCup = makeOperation(http, "api/competition", "POST", "rescue-cup/{week}/join");
     // POST api/competition/tournaments/{tournamentId}/join
     this.joinTournament = makeOperation(http, "api/competition", "POST", "tournaments/{tournamentId}/join");
     // POST api/competition/my-egg-events
@@ -39,6 +41,8 @@ class CompetitionModule {
     this.publishLeagues = makeOperation(http, "api/competition", "PUT", "leagues/{competitionType}/{seasonType}");
     // PUT api/competition/tournaments
     this.publishTournament = makeOperation(http, "api/competition", "PUT", "tournaments");
+    // GET api/competition/rescue-cup
+    this.rescueCup = makeOperation(http, "api/competition", "GET", "rescue-cup");
   }
 }
 

@@ -2,7 +2,7 @@
 
 Source controller: [`CompetitionController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/CompetitionController.cs)
 Route prefix: `api/competition`
-12 operation(s).
+14 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -22,10 +22,12 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `getMyLeague` | GET | `api/competition/my-league/{competitionType}/{seasonType}` | `competitionType`, `seasonType` | – | – |
 | `getMyRank` | GET | `api/competition/my-rank/{competitionType}/{seasonType}` | `competitionType`, `seasonType` | – | – |
 | `getMyStats` | GET | `api/competition/stats/{competitionType}/{seasonType}` | `competitionType`, `seasonType` | – | – |
+| `joinRescueCup` | POST | `api/competition/rescue-cup/{week}/join` | `week` | – | remaining args |
 | `joinTournament` | POST | `api/competition/tournaments/{tournamentId}/join` | `tournamentId` | – | remaining args |
 | `myEggEvents` | POST | `api/competition/my-egg-events` | – | – | remaining args |
 | `publishLeagues` | PUT | `api/competition/leagues/{competitionType}/{seasonType}` | `competitionType`, `seasonType` | – | remaining args |
 | `publishTournament` | PUT | `api/competition/tournaments` | – | – | remaining args |
+| `rescueCup` | GET | `api/competition/rescue-cup` | – | – | – |
 
 ## Example
 

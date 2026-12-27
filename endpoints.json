@@ -2219,6 +2219,35 @@
           "inner": "OASISResult<List<EggEventCard>>"
         },
         "summary": "Egg events with only the signed-in player's own standing.</summary>"
+      },
+      "RescueCup": {
+        "verb": "GET",
+        "route": "rescue-cup",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Read the weekly Rescue Cup for the signed-in avatar."
+      },
+      "JoinRescueCup": {
+        "verb": "POST",
+        "route": "rescue-cup/{week}/join",
+        "routeParams": [
+          {
+            "name": "week",
+            "type": "string"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Join the displayed Rescue Cup using the week returned by rescueCup."
       }
     }
   },
