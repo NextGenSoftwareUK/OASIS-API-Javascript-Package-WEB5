@@ -11651,6 +11651,18 @@
         },
         "summary": "Edits a quest with new DNA configuration."
       },
+      "GetAdventures": {
+        "verb": "GET",
+        "route": "adventures",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": null,
+          "inner": "IActionResult"
+        },
+        "summary": "Read the signed-in avatar's adventure calendar."
+      },
       "GetAllIQuests": {
         "verb": "GET",
         "route": "",
