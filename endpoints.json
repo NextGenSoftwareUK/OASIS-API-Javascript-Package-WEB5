@@ -2220,6 +2220,36 @@
         },
         "summary": "Egg events with only the signed-in player's own standing.</summary>"
       },
+      "CombatSprint": {
+        "verb": "GET",
+        "route": "combat-sprint",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<SprintCard>"
+        },
+        "summary": "Read the weekly sprint standings for the signed-in avatar."
+      },
+      "JoinClanCup": {
+        "verb": "POST",
+        "route": "rescue-cup/{week}/clan",
+        "routeParams": [
+          {
+            "name": "week",
+            "type": "string"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "bodyParam": "name",
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Enter the displayed week with your verified clan."
+      },
       "RescueCup": {
         "verb": "GET",
         "route": "rescue-cup",

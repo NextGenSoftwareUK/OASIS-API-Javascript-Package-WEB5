@@ -4,7 +4,7 @@ Generated from `src/modules/*.js` by `scripts/generate-docs.js`. Regenerate
 after running `node scripts/generate-modules.js` against an updated
 `endpoints.json` so the docs never drift from the actual code.
 
-- [Module Reference](#module-reference) (32 modules, 651 operations)
+- [Module Reference](#module-reference) (32 modules, 653 operations)
 
 ## Module Reference
 
@@ -15,7 +15,7 @@ after running `node scripts/generate-modules.js` against an updated
 | [`star.celestialBodiesMetaData`](modules/CelestialBodiesMetaData.md) | `api/celestialBodiesMetaData` | 21 |
 | [`star.celestialSpaces`](modules/CelestialSpaces.md) | `api/celestialSpaces` | 22 |
 | [`star.chapters`](modules/Chapters.md) | `api/chapters` | 20 |
-| [`star.competition`](modules/Competition.md) | `api/competition` | 14 |
+| [`star.competition`](modules/Competition.md) | `api/competition` | 16 |
 | [`star.cosmic`](modules/Cosmic.md) | `api/cosmic` | 72 |
 | [`star.games`](modules/Games.md) | `api/games` | 55 |
 | [`star.geoHotSpots`](modules/GeoHotSpots.md) | `api/geoHotSpots` | 22 |

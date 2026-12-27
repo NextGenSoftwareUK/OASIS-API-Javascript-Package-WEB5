@@ -34,3 +34,15 @@ test('Rescue Cup reads and joins as the signed-in avatar without sending an iden
     method: 'POST', url: 'api/competition/rescue-cup/20261220/join', body: undefined
   });
 });
+
+test('competition reads scores and submits a clan name as a JSON string without URL parameters', async () => {
+  const cup = new CompetitionModule({ request: (method, url, opts) => ({ method, url, ...opts }) });
+  const result = await cup.joinClanCup({ week: '20261220', name: 'Sky "Stars" & Friends' });
+  assert.equal(result.method, 'POST');
+  assert.equal(result.url, 'api/competition/rescue-cup/20261220/clan');
+  assert.equal(result.query, undefined);
+  assert.equal(result.body, 'Sky "Stars" & Friends');
+  assert.deepEqual(await new CompetitionModule(http).combatSprint(), {
+    method: 'GET', url: 'api/competition/combat-sprint', body: undefined
+  });
+});
