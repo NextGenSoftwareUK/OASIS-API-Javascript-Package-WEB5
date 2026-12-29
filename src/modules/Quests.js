@@ -23,6 +23,8 @@ class QuestsModule {
     this.addSubQuest = makeOperation(http, "api/quests", "POST", "{id}/subquests");
     // POST api/quests/{id}/progress
     this.applyQuestProgress = makeOperation(http, "api/quests", "POST", "{id}/progress");
+    // POST api/quests/{id:guid}/bind-objective
+    this.bindMapObjective = makeOperation(http, "api/quests", "POST", "{id:guid}/bind-objective");
     // GET api/quests/{id}/can-start
     this.canStartQuest = makeOperation(http, "api/quests", "GET", "{id}/can-start");
     // POST api/quests/{id}/clone

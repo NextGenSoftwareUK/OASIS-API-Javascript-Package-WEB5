@@ -68,3 +68,19 @@ test('calendar and competition routes survive module regeneration', () => {
     assert.equal(op.route, route);
   }
 });
+
+test('map quest links preserve the objective and consume only the quest id', async () => {
+  const { QuestsModule } = require('../src/modules/Quests');
+  const quests = new QuestsModule(http);
+  const body = { objectiveId: id, gameId: 'OQUAKE', mapName: 'garden', triggerType: 'ScriptNumber', triggerValue: 1 };
+  assert.deepEqual(await quests.bindMapObjective({ id, ...body }), {method:'POST', url:'api/quests/'+id+'/bind-objective', body});
+  assert.equal((await quests.getAdventures()).url, 'api/quests/adventures');
+});
+test('cup and portal routes preserve scalar and array bodies', async () => {
+  const cup = new CompetitionModule(http);
+  assert.equal((await cup.previousRescueCup()).url, 'api/competition/rescue-cup/previous');
+  assert.deepEqual(await cup.joinClanCup({week:'2026-W49',name:'Fern'}), {method:'POST',url:'api/competition/rescue-cup/2026-W49/clan',body:'Fern'});
+  const portals = new PortalsModule(http);
+  assert.equal((await portals.rescueCatalogueV1()).url, 'api/portals/catalogue/v1');
+  assert.deepEqual((await portals.lightZones({sites:['park','beach']})).body, ['park','beach']);
+});

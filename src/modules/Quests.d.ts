@@ -16,6 +16,9 @@ export declare class QuestsModule {
   /** POST api/quests/{id}/progress */
   applyQuestProgress(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** POST api/quests/{id:guid}/bind-objective */
+  bindMapObjective(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** GET api/quests/{id}/can-start */
   canStartQuest(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

@@ -43,6 +43,9 @@ export declare class CompetitionModule {
   /** POST api/competition/my-egg-events */
   myEggEvents(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/competition/rescue-cup/previous */
+  previousRescueCup(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** PUT api/competition/leagues/{competitionType}/{seasonType} */
   publishLeagues(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

@@ -2278,6 +2278,18 @@
           "inner": "OASISResult<RescueCupCard>"
         },
         "summary": "Join the displayed Rescue Cup using the week returned by rescueCup."
+      },
+      "PreviousRescueCup": {
+        "verb": "GET",
+        "route": "rescue-cup/previous",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": null
       }
     }
   },
@@ -10180,7 +10192,7 @@
           "wrapper": null,
           "inner": "object"
         },
-        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX → aliased to OQUAKE2; ODUKE3D-RT → ODUKE3D; ODOOM3-BFG → ODOOM3.",
+        "summary": "Returns all OASIS game assets, optionally filtered by gameId. OQUAKE2-RTX â†’ aliased to OQUAKE2; ODUKE3D-RT â†’ ODUKE3D; ODOOM3-BFG â†’ ODOOM3.",
         "query": [
           "gameId"
         ]
@@ -12221,6 +12233,23 @@
         "requestType": null,
         "responseType": null,
         "summary": "POST /api/Quests/{id}/start"
+      },
+      "BindMapObjective": {
+        "verb": "POST",
+        "route": "{id:guid}/bind-objective",
+        "routeParams": [
+          {
+            "name": "id",
+            "type": "Guid"
+          }
+        ],
+        "queryParams": [],
+        "requestType": "QuestMapBinding",
+        "responseType": {
+          "wrapper": null,
+          "inner": "IActionResult"
+        },
+        "summary": null
       }
     }
   },

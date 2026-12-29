@@ -2,7 +2,7 @@
 
 Source controller: [`QuestsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/QuestsController.cs)
 Route prefix: `api/quests`
-44 operation(s).
+45 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -18,6 +18,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `addQuestObjective` | POST | `api/quests/{id}/objectives` | `id` | – | remaining args |
 | `addSubQuest` | POST | `api/quests/{id}/subquests` | `id` | – | remaining args |
 | `applyQuestProgress` | POST | `api/quests/{id}/progress` | `id` | – | remaining args |
+| `bindMapObjective` | POST | `api/quests/{id:guid}/bind-objective` | `id` | – | remaining args |
 | `canStartQuest` | GET | `api/quests/{id}/can-start` | `id` | – | – |
 | `cloneQuest` | POST | `api/quests/{id}/clone` | `id` | – | remaining args |
 | `completeQuest` | POST | `api/quests/{id}/complete` | `id` | – | `completionNotes` |
@@ -29,8 +30,8 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `deleteIQuest` | DELETE | `api/quests/{id}` | `id` | – | – |
 | `downloadQuest` | POST | `api/quests/{id}/download` | `id` | `version`, `downloadPath`, `reInstall` | remaining args |
 | `editQuest` | POST | `api/quests/{id}/edit` | `id` | – | remaining args |
-| `getAllIQuests` | GET | `api/quests` | – | – | – |
 | `getAdventures` | GET | `api/quests/adventures` | – | – | – |
+| `getAllIQuests` | GET | `api/quests` | – | – | – |
 | `getAllQuestsForAvatar` | GET | `api/quests/all-for-avatar` | – | – | – |
 | `getAllQuestsForAvatarGame` | GET | `api/quests/all-for-avatar/game` | – | – | – |
 | `getFirstObjectiveActivationEvents` | GET | `api/quests/{id}/first-objective-events` | `id` | – | – |
