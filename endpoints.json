@@ -2219,6 +2219,65 @@
           "inner": "OASISResult<List<EggEventCard>>"
         },
         "summary": "Egg events with only the signed-in player's own standing.</summary>"
+      },
+      "CombatSprint": {
+        "verb": "GET",
+        "route": "combat-sprint",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<SprintCard>"
+        },
+        "summary": "Read the weekly sprint standings for the signed-in avatar."
+      },
+      "JoinClanCup": {
+        "verb": "POST",
+        "route": "rescue-cup/{week}/clan",
+        "routeParams": [
+          {
+            "name": "week",
+            "type": "string"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "bodyParam": "name",
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Enter the displayed week with your verified clan."
+      },
+      "RescueCup": {
+        "verb": "GET",
+        "route": "rescue-cup",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Read the weekly Rescue Cup for the signed-in avatar."
+      },
+      "JoinRescueCup": {
+        "verb": "POST",
+        "route": "rescue-cup/{week}/join",
+        "routeParams": [
+          {
+            "name": "week",
+            "type": "string"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<RescueCupCard>"
+        },
+        "summary": "Join the displayed Rescue Cup using the week returned by rescueCup."
       }
     }
   },
@@ -11235,6 +11294,85 @@
           "inner": "CrossTimeView"
         },
         "summary": null
+      },
+      "Journey": {
+        "verb": "POST",
+        "route": "journey",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "JourneyCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "WorldJourney"
+        },
+        "summary": null
+      },
+      "RescueCatalogueV1": {
+        "verb": "GET",
+        "route": "catalogue/v1",
+        "routeParams": [],
+        "queryParams": [
+          {
+            "name": "id",
+            "type": "Guid?",
+            "optional": true
+          }
+        ],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "RescueDefinition[]"
+        },
+        "summary": null
+      },
+      "SpeciesV1": {
+        "verb": "GET",
+        "route": "~/api/pets/species/v1",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CompanionGuide[]"
+        },
+        "summary": null
+      },
+      "ReadPlanetLight": {
+        "verb": "GET",
+        "route": "planet-light",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "PlanetLight"
+        },
+        "summary": null
+      },
+      "LightZones": {
+        "verb": "POST",
+        "route": "light-zones",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "string[]",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "string[]"
+        },
+        "summary": null,
+        "bodyParam": "sites"
+      },
+      "RestoreLight": {
+        "verb": "POST",
+        "route": "light-mission",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "LightCommand",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "LightMission"
+        },
+        "summary": null
       }
     }
   },
@@ -11530,6 +11668,18 @@
           "inner": "IActionResult"
         },
         "summary": "Edits a quest with new DNA configuration."
+      },
+      "GetAdventures": {
+        "verb": "GET",
+        "route": "adventures",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": null,
+          "inner": "IActionResult"
+        },
+        "summary": "Read the signed-in avatar's adventure calendar."
       },
       "GetAllIQuests": {
         "verb": "GET",

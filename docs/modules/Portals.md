@@ -2,7 +2,7 @@
 
 Source controller: [`PortalsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/PortalsController.cs)
 Route prefix: `api/portals`
-9 operation(s).
+15 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -20,8 +20,14 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `getAllPortals` | GET | `api/portals` | – | – | – |
 | `getPortal` | GET | `api/portals/{portalId}` | `portalId` | – | – |
 | `incubate` | POST | `api/eggs/incubate/{eggId:guid}` | `eggId` | – | remaining args |
+| `journey` | POST | `api/portals/journey` | – | – | remaining args |
+| `lightZones` | POST | `api/portals/light-zones` | – | – | `sites` |
 | `lockPortal` | POST | `api/portals/{portalId}/lock` | `portalId` | – | remaining args |
+| `readPlanetLight` | GET | `api/portals/planet-light` | – | – | – |
 | `registerPortal` | POST | `api/portals` | – | – | remaining args |
+| `rescueCatalogueV1` | GET | `api/portals/catalogue/v1` | – | – | – |
+| `restoreLight` | POST | `api/portals/light-mission` | – | – | remaining args |
+| `speciesV1` | GET | `api/pets/species/v1` | – | – | – |
 | `unlockPortal` | POST | `api/portals/{portalId}/unlock` | `portalId` | – | remaining args |
 
 ## Example

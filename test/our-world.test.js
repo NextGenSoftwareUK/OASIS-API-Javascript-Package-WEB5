@@ -26,3 +26,45 @@ test('egg routes keep their own prefix', async () => {
   assert.equal((await new PortalsModule(http).incubate({ eggId: id })).url, 'api/eggs/incubate/' + id);
   assert.equal((await new CompetitionModule(http).myEggEvents({})).url, 'api/competition/my-egg-events');
 });
+
+test('Rescue Cup reads and joins as the signed-in avatar without sending an identity', async () => {
+  const cup = new CompetitionModule(http);
+  assert.deepEqual(await cup.rescueCup({}), { method: 'GET', url: 'api/competition/rescue-cup', body: undefined });
+  assert.deepEqual(await cup.joinRescueCup({ week: '20261220' }), {
+    method: 'POST', url: 'api/competition/rescue-cup/20261220/join', body: undefined
+  });
+});
+
+test('competition reads scores and submits a clan name as a JSON string without URL parameters', async () => {
+  const cup = new CompetitionModule({ request: (method, url, opts) => ({ method, url, ...opts }) });
+  const result = await cup.joinClanCup({ week: '20261220', name: 'Sky "Stars" & Friends' });
+  assert.equal(result.method, 'POST');
+  assert.equal(result.url, 'api/competition/rescue-cup/20261220/clan');
+  assert.equal(result.query, undefined);
+  assert.equal(result.body, 'Sky "Stars" & Friends');
+  assert.deepEqual(await new CompetitionModule(http).combatSprint(), {
+    method: 'GET', url: 'api/competition/combat-sprint', body: undefined
+  });
+});
+
+test('reads adventures for the signed-in avatar without supplying progress', async () => {
+  const { QuestsModule } = require('../src/modules/Quests');
+  assert.deepEqual(await new QuestsModule(http).getAdventures(), {
+    method: 'GET', url: 'api/quests/adventures', body: undefined
+  });
+});
+
+test('calendar and competition routes survive module regeneration', () => {
+  const catalog = require('../endpoints.json');
+  for (const [controller, name, verb, route] of [
+    ['Quests', 'GetAdventures', 'GET', 'adventures'],
+    ['Competition', 'CombatSprint', 'GET', 'combat-sprint'],
+    ['Competition', 'JoinClanCup', 'POST', 'rescue-cup/{week}/clan'],
+    ['Portals', 'CrossTime', 'POST', 'cross-time']
+  ]) {
+    const op = catalog[controller + 'Controller.cs'].ops[name];
+    assert.ok(op, name);
+    assert.equal(op.verb, verb);
+    assert.equal(op.route, route);
+  }
+});

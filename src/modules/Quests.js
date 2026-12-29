@@ -45,6 +45,8 @@ class QuestsModule {
     this.downloadQuest = makeOperation(http, "api/quests", "POST", "{id}/download", {"query":["version","downloadPath","reInstall"]});
     // POST api/quests/{id}/edit
     this.editQuest = makeOperation(http, "api/quests", "POST", "{id}/edit");
+    // GET api/quests/adventures
+    this.getAdventures = makeOperation(http, "api/quests", "GET", "adventures");
     // GET api/quests/
     this.getAllIQuests = makeOperation(http, "api/quests", "GET", "");
     // GET api/quests/all-for-avatar
