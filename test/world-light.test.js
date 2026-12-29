@@ -24,5 +24,10 @@ test('Our World sends site arrays, journey operations and mission visits without
   const planet = await client.readPlanetLight();
   assert.equal(planet.path, prefix + 'planet-light');
   assert.equal(planet.method, 'GET');
+  const catalogue = await client.rescueCatalogueV1();
+  assert.equal(catalogue.path, prefix + 'catalogue/v1');
+  assert.equal(catalogue.method, 'GET');
+  const one = await client.rescueCatalogueV1({id: visit.visitId});
+  assert.deepEqual(one.query, {id: visit.visitId});
   assert.equal((await client.speciesV1()).path, 'api/pets/species/v1');
 });

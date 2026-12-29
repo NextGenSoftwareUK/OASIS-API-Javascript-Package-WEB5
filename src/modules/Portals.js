@@ -37,6 +37,8 @@ class PortalsModule {
     this.readPlanetLight = makeOperation(http, "api/portals", "GET", "planet-light");
     // POST api/portals/
     this.registerPortal = makeOperation(http, "api/portals", "POST", "");
+    // GET api/portals/catalogue/v1
+    this.rescueCatalogueV1 = makeOperation(http, "api/portals", "GET", "catalogue/v1");
     // POST api/portals/light-mission
     this.restoreLight = makeOperation(http, "api/portals", "POST", "light-mission");
     // GET api/pets/species/v1

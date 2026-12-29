@@ -37,6 +37,9 @@ export declare class PortalsModule {
   /** POST api/portals/ */
   registerPortal(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
+  /** GET api/portals/catalogue/v1 */
+  rescueCatalogueV1(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
   /** POST api/portals/light-mission */
   restoreLight(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 

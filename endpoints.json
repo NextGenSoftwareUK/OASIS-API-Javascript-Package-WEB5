@@ -11307,6 +11307,24 @@
         },
         "summary": null
       },
+      "RescueCatalogueV1": {
+        "verb": "GET",
+        "route": "catalogue/v1",
+        "routeParams": [],
+        "queryParams": [
+          {
+            "name": "id",
+            "type": "Guid?",
+            "optional": true
+          }
+        ],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "RescueDefinition[]"
+        },
+        "summary": null
+      },
       "SpeciesV1": {
         "verb": "GET",
         "route": "~/api/pets/species/v1",
