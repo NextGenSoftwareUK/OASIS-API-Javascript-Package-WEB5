@@ -122,15 +122,17 @@ test('logout clears the session', async () => {
   assert.equal(star.auth.getSession(), null);
 });
 
-test('all 26 generated modules are attached to the client', async () => {
+test('all generated modules are attached to the client', async () => {
   const star = new STARClient({ baseUrl: 'https://example.test', persistSession: false, fetchImpl: fakeFetch([]) });
   const expectedModules = [
-    'avatar', 'celestialBodies', 'celestialBodiesMetaData', 'celestialSpaces', 'chapters',
-    'competition', 'cosmic', 'games', 'geoHotSpots', 'geoNFTs', 'health', 'holons',
-    'holonsMetaData', 'inventoryItems', 'libraries', 'missions', 'nFTs', 'oAPPs', 'parks',
-    'plugins', 'quests', 'runtimes', 'sTAR', 'templates', 'zomes', 'zomesMetaData'
+    'avatar', 'celestialBodies', 'celestialBodiesMetaData', 'celestialSpaces', 'campaigns',
+    'chapters', 'competition', 'cosmic', 'games', 'geoHotSpots',
+    'geoNFTs', 'health', 'holons', 'holonsMetaData', 'inventoryItems',
+    'libraries', 'mapEntities', 'missions', 'nFTs', 'oAPPs',
+    'oAssets', 'parks', 'plugins', 'portals', 'quests',
+    'runtimes', 'sTAR', 'spawnEvents', 'teleport', 'templates',
+    'zomes', 'zomesMetaData', 'starnet',
   ];
-  assert.equal(expectedModules.length, 26);
   for (const name of expectedModules) {
     assert.ok(star[name], `expected star.${name} to be attached`);
   }

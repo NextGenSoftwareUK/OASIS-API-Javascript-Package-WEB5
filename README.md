@@ -289,6 +289,20 @@ await star.quests.startQuest({ id: questId });
 await star.quests.completeQuest({ id: questId, completionNotes: 'Done!' });
 ```
 
+### Campaigns (`star.campaigns`)
+
+Use `getActiveCampaigns()` for open published stories and `loadAllCampaignsForAvatar()` for your authored library. Create a definition with your own active mission IDs in story order.
+
+```js
+await star.campaigns.createCampaign({
+  name: 'The First Breach', description: 'Follow the signal.',
+  period: 'Eternal', startsUtc: '2026-01-01T00:00:00Z',
+  missionIds: [firstMissionId, secondMissionId], sequential: true
+});
+```
+
+Weekly, Monthly, Quarterly and Annual editions require an exclusive UTC `endsUtc`. Creation does not publish the campaign.
+
 ### Missions (`star.missions`)
 
 ```js

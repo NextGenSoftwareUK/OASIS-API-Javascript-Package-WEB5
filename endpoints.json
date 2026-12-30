@@ -1536,6 +1536,47 @@
       }
     }
   },
+  "CampaignsController.cs": {
+    "route_prefix": "api/campaigns",
+    "ops": {
+      "GetActiveCampaigns": {
+        "verb": "GET",
+        "route": "active",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "List<CampaignDefinition>"
+        },
+        "summary": "Discover open published campaigns."
+      },
+      "LoadAllCampaignsForAvatar": {
+        "verb": "GET",
+        "route": "load-all-for-avatar",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "List<CampaignDefinition>"
+        },
+        "summary": "List active editions authored by the signed-in avatar."
+      },
+      "CreateCampaign": {
+        "verb": "POST",
+        "route": "create",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": "CampaignDefinition",
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CampaignDefinition"
+        },
+        "summary": "Create a campaign from ordered mission IDs owned by the signed-in avatar."
+      }
+    }
+  },
   "ChaptersController.cs": {
     "route_prefix": "api/chapters",
     "ops": {

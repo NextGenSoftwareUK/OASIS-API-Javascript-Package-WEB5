@@ -2,6 +2,7 @@
 import type { OASISResponse, OASISSession } from './src/core/types';
 import type { AuthModule } from './src/modules/Auth';
 import type { AvatarModule } from './src/modules/Avatar';
+import type { CampaignsModule } from './src/modules/Campaigns';
 import type { CelestialBodiesModule } from './src/modules/CelestialBodies';
 import type { CelestialBodiesMetaDataModule } from './src/modules/CelestialBodiesMetaData';
 import type { CelestialSpacesModule } from './src/modules/CelestialSpaces';
@@ -68,6 +69,7 @@ export declare class STARClient {
   readonly tokenStore: TokenStore;
   readonly auth: AuthModule;
   readonly avatar: AvatarModule;
+  readonly campaigns: CampaignsModule;
   readonly celestialBodies: CelestialBodiesModule;
   readonly celestialBodiesMetaData: CelestialBodiesMetaDataModule;
   readonly celestialSpaces: CelestialSpacesModule;

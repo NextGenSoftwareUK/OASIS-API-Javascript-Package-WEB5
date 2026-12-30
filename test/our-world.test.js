@@ -84,3 +84,16 @@ test('cup and portal routes preserve scalar and array bodies', async () => {
   assert.equal((await portals.rescueCatalogueV1()).url, 'api/portals/catalogue/v1');
   assert.deepEqual((await portals.lightZones({sites:['park','beach']})).body, ['park','beach']);
 });
+
+test('campaign catalogue and author library are distinct and creation keeps mission order', async () => {
+  const { CampaignsModule } = require('../src/modules/Campaigns');
+  const client = new CampaignsModule(http);
+  for (const [name, route] of [['getActiveCampaigns', 'active'], ['loadAllCampaignsForAvatar', 'load-all-for-avatar']]) {
+    const request = await client[name]();
+    assert.equal(request.method, 'GET');
+    assert.equal(request.url, 'api/campaigns/' + route);
+  }
+  const body = { name: 'Rift', period: 'Eternal', startsUtc: '2027-01-01T00:00:00Z',
+    missionIds: [id, '11111111-1111-4111-8111-111111111111'], sequential: true };
+  assert.deepEqual(await client.createCampaign(body), { method: 'POST', url: 'api/campaigns/create', body });
+});

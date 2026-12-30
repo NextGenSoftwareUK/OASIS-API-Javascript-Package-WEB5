@@ -5,6 +5,7 @@ const { AvatarModule } = require('./Avatar');
 const { CelestialBodiesModule } = require('./CelestialBodies');
 const { CelestialBodiesMetaDataModule } = require('./CelestialBodiesMetaData');
 const { CelestialSpacesModule } = require('./CelestialSpaces');
+const { CampaignsModule } = require('./Campaigns');
 const { ChaptersModule } = require('./Chapters');
 const { CompetitionModule } = require('./Competition');
 const { CosmicModule } = require('./Cosmic');
@@ -45,6 +46,7 @@ function attachGeneratedModules(client, http) {
   client.celestialBodies = client.celestialBodies || new CelestialBodiesModule(http);
   client.celestialBodiesMetaData = client.celestialBodiesMetaData || new CelestialBodiesMetaDataModule(http);
   client.celestialSpaces = client.celestialSpaces || new CelestialSpacesModule(http);
+  client.campaigns = client.campaigns || new CampaignsModule(http);
   client.chapters = client.chapters || new ChaptersModule(http);
   client.competition = client.competition || new CompetitionModule(http);
   client.cosmic = client.cosmic || new CosmicModule(http);

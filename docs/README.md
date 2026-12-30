@@ -4,13 +4,14 @@ Generated from `src/modules/*.js` by `scripts/generate-docs.js`. Regenerate
 after running `node scripts/generate-modules.js` against an updated
 `endpoints.json` so the docs never drift from the actual code.
 
-- [Module Reference](#module-reference) (32 modules, 657 operations)
+- [Module Reference](#module-reference) (33 modules, 660 operations)
 
 ## Module Reference
 
 | Client property | Route prefix | Operations |
 | --- | --- | --- |
 | [`star.avatar`](modules/Avatar.md) | `api/avatar` | 13 |
+| [`star.campaigns`](modules/Campaigns.md) | `api/campaigns` | 3 |
 | [`star.celestialBodies`](modules/CelestialBodies.md) | `api/celestialBodies` | 22 |
 | [`star.celestialBodiesMetaData`](modules/CelestialBodiesMetaData.md) | `api/celestialBodiesMetaData` | 21 |
 | [`star.celestialSpaces`](modules/CelestialSpaces.md) | `api/celestialSpaces` | 22 |
