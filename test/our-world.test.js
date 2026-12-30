@@ -97,3 +97,13 @@ test('campaign catalogue and author library are distinct and creation keeps miss
     missionIds: [id, '11111111-1111-4111-8111-111111111111'], sequential: true };
   assert.deepEqual(await client.createCampaign(body), { method: 'POST', url: 'api/campaigns/create', body });
 });
+
+test('campaign visibility uses the owned campaign path', async () => {
+  const { CampaignsModule } = require('../src/modules/Campaigns');
+  const client = new CampaignsModule(http);
+  for (const action of ['publish', 'unpublish']) {
+    const sent = await client[action + 'Campaign']({ id });
+    assert.equal(sent.method, 'POST');
+    assert.equal(sent.url, 'api/campaigns/' + id + '/' + action);
+  }
+});

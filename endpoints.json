@@ -1563,6 +1563,40 @@
         },
         "summary": "List active editions authored by the signed-in avatar."
       },
+      "UnpublishCampaign": {
+        "verb": "POST",
+        "route": "{id}/unpublish",
+        "routeParams": [
+          {
+            "name": "id",
+            "type": "Guid"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CampaignDefinition"
+        },
+        "summary": "Unpublish a campaign owned by this avatar."
+      },
+      "PublishCampaign": {
+        "verb": "POST",
+        "route": "{id}/publish",
+        "routeParams": [
+          {
+            "name": "id",
+            "type": "Guid"
+          }
+        ],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "OASISResult",
+          "inner": "CampaignDefinition"
+        },
+        "summary": "Publish a campaign owned by this avatar."
+      },
       "CreateCampaign": {
         "verb": "POST",
         "route": "create",

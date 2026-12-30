@@ -21,6 +21,10 @@ class CampaignsModule {
     this.getActiveCampaigns = makeOperation(http, "api/campaigns", "GET", "active");
     // GET api/campaigns/load-all-for-avatar
     this.loadAllCampaignsForAvatar = makeOperation(http, "api/campaigns", "GET", "load-all-for-avatar");
+    // POST api/campaigns/{id}/publish
+    this.publishCampaign = makeOperation(http, "api/campaigns", "POST", "{id}/publish");
+    // POST api/campaigns/{id}/unpublish
+    this.unpublishCampaign = makeOperation(http, "api/campaigns", "POST", "{id}/unpublish");
   }
 }
 

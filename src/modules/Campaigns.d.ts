@@ -12,4 +12,10 @@ export declare class CampaignsModule {
 
   /** GET api/campaigns/load-all-for-avatar */
   loadAllCampaignsForAvatar(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/campaigns/{id}/publish */
+  publishCampaign(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
+
+  /** POST api/campaigns/{id}/unpublish */
+  unpublishCampaign(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 }
