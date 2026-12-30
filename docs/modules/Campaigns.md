@@ -2,7 +2,7 @@
 
 Source controller: [`CampaignsController.cs`](https://github.com/NextGenSoftwareUK/OASIS/blob/main/STAR%20ODK/NextGenSoftware.OASIS.STAR.WebAPI/Controllers/CampaignsController.cs)
 Route prefix: `api/campaigns`
-3 operation(s).
+5 operation(s).
 
 All methods are generated 1:1 from the controller's real `[Http*]` routes (see
 [Conventions](../README.md#calling-any-endpoint)). They take a single args
@@ -17,6 +17,8 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `createCampaign` | POST | `api/campaigns/create` | – | – | remaining args |
 | `getActiveCampaigns` | GET | `api/campaigns/active` | – | – | – |
 | `loadAllCampaignsForAvatar` | GET | `api/campaigns/load-all-for-avatar` | – | – | – |
+| `publishCampaign` | POST | `api/campaigns/{id}/publish` | `id` | – | remaining args |
+| `unpublishCampaign` | POST | `api/campaigns/{id}/unpublish` | `id` | – | remaining args |
 
 ## Example
 
