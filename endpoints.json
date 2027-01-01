@@ -2283,6 +2283,18 @@
         "responseType": null,
         "summary": "PUT /api/competition/tournaments"
       },
+      "MyKarmaEntries": {
+        "verb": "POST",
+        "route": "my-karma-entries",
+        "routeParams": [],
+        "queryParams": [],
+        "requestType": null,
+        "responseType": {
+          "wrapper": "Task",
+          "inner": "OASISResult<List<Guid>>"
+        },
+        "summary": "Current Karma tournament IDs for the signed-in avatar only."
+      },
       "MyEggEvents": {
         "verb": "POST",
         "route": "my-egg-events",

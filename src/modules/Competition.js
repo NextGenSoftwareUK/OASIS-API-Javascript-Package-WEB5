@@ -40,6 +40,7 @@ class CompetitionModule {
     // POST api/competition/tournaments/{tournamentId}/join
     this.joinTournament = makeOperation(http, "api/competition", "POST", "tournaments/{tournamentId}/join");
     // POST api/competition/my-egg-events
+    this.myKarmaEntries = makeOperation(http, "api/competition", "POST", "my-karma-entries");
     this.myEggEvents = makeOperation(http, "api/competition", "POST", "my-egg-events");
     // GET api/competition/rescue-cup/previous
     this.previousRescueCup = makeOperation(http, "api/competition", "GET", "rescue-cup/previous");
