@@ -41,6 +41,7 @@ export declare class CompetitionModule {
   joinTournament(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** POST api/competition/my-egg-events */
+  myKarmaEntries(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
   myEggEvents(args?: Record<string, any>, requestOptions?: { idempotencyKey?: string }): Promise<OASISResponse>;
 
   /** GET api/competition/rescue-cup/previous */

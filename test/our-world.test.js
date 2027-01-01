@@ -24,6 +24,7 @@ test('arena sends the turn to api/pets/arena with its operation and revision', a
 });
 test('egg routes keep their own prefix', async () => {
   assert.equal((await new PortalsModule(http).incubate({ eggId: id })).url, 'api/eggs/incubate/' + id);
+  assert.equal((await new CompetitionModule(http).myKarmaEntries({})).url, 'api/competition/my-karma-entries');
   assert.equal((await new CompetitionModule(http).myEggEvents({})).url, 'api/competition/my-egg-events');
 });
 

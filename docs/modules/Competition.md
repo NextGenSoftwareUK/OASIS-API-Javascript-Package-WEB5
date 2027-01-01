@@ -26,6 +26,7 @@ URL; everything else becomes the query string (GET/DELETE) or JSON body
 | `joinClanCup` | POST | `api/competition/rescue-cup/{week}/clan` | `week` | – | `name` |
 | `joinRescueCup` | POST | `api/competition/rescue-cup/{week}/join` | `week` | – | remaining args |
 | `joinTournament` | POST | `api/competition/tournaments/{tournamentId}/join` | `tournamentId` | – | remaining args |
+| `myKarmaEntries` | POST | `api/competition/my-karma-entries` | – | – | remaining args |
 | `myEggEvents` | POST | `api/competition/my-egg-events` | – | – | remaining args |
 | `previousRescueCup` | GET | `api/competition/rescue-cup/previous` | – | – | – |
 | `publishLeagues` | PUT | `api/competition/leagues/{competitionType}/{seasonType}` | `competitionType`, `seasonType` | – | remaining args |
